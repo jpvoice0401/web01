@@ -237,7 +237,10 @@
             if (modalVideo) {
                 modalImg.style.display = "none";
                 modalVideo.style.display = "block";
-                modalVideo.src = project.video;
+                const isMobileViewport = window.matchMedia("(max-width: 768px)").matches;
+                modalVideo.src = isMobileViewport && project.mobileVideo
+                    ? project.mobileVideo
+                    : project.video;
                 modalVideo.onloadedmetadata = () => {
                     if (modalVideo.videoWidth && modalVideo.videoHeight) {
                         const ratio = modalVideo.videoWidth / modalVideo.videoHeight;

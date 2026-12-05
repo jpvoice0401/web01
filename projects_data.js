@@ -7,8 +7,9 @@
  * 1. "media-art" : MEDIA ART (TouchDesigner 실시간 비전 & 인터랙티브 연구 - 2편) [ALL 맨 위]
  * 2. "artwork"   : ARTWORK (엄선 큐레이션 [UN]-VEIL 시리즈 및 순수미술 대표 연작)
  * 3. "ax-ai"     : AX/AI (생성형 AI 영상, AI IP 디자인)
- * 4. "bx"        : BX (브랜드 아이덴티티, 럭셔리 패키지, 룸키 카드, 공간 그래픽 - 10편)
- * 5. "academic"  : ACADEMIC (생성형 AI 릴레이 특강, 산학 융합 V컬러링, 학술 연구논문 - 3편)
+ * 4. "digital-dev": DIGITAL / AX DEV (반응형 웹사이트 및 디지털 아카이브)
+ * 5. "bx"        : BX (브랜드 아이덴티티, 럭셔리 패키지, 룸키 카드, 공간 그래픽 - 10편)
+ * 6. "academic"  : ACADEMIC (생성형 AI 릴레이 특강, 산학 융합 V컬러링, 학술 연구논문 - 3편)
  * ==============================================================================
  */
 
@@ -71,6 +72,51 @@ const PORTFOLIO_PROJECTS = [
         "description": "한세대학교 신규 대표홈페이지 구축 TF 디자인 부문 총괄로서, 대학의 브랜드 정체성과 사용자 경험을 위한 전체 기획부터 메인 UI/UX 인터페이스 디자인, 비주얼 가이드라인 수립까지 전 과정을 총괄 지휘했습니다.",
         "featured": true,
         "link": "https://hansei.ac.kr"
+    },
+    {
+        "id": "junggoje-digital-heritage",
+        "category": "digital-dev",
+        "categories": ["digital-dev"],
+        "categoryName": "DIGITAL / AX DEV",
+        "title": "JUNGGOJE : LIVING DANCE ARCHIVE\n중고제 춤을 읽다 — 디지털 아카이브",
+        "subtitle": "중고제예무회 공식 웹사이트 — 전통춤의 역사와 예인의 계보를 잇는 반응형 디지털 경험",
+        "year": "2026",
+        "client": "중고제예무회",
+        "image": "work_images/digital-dev/joonggoje/joonggoje_web.png",
+        "video": "work_images/digital-dev/joonggoje/joonggoje_web_demo.mp4",
+        "mobileVideo": "work_images/digital-dev/joonggoje/joonggoje_mobile_demo.mp4",
+        "gallery": [
+            "work_images/digital-dev/joonggoje/joonggoje_web.png",
+            "work_images/digital-dev/joonggoje/joonggoje_ipad.png",
+            "work_images/digital-dev/joonggoje/joonggoje_mobile.png",
+            "work_images/digital-dev/joonggoje/joonggoje_planning.png",
+            "work_images/digital-dev/joonggoje/joonggoje_roots.png",
+            "work_images/digital-dev/joonggoje/joonggoje_hong.png",
+            "work_images/digital-dev/joonggoje/joonggoje_yeom.png",
+            "work_images/digital-dev/joonggoje/joonggoje_lee.png",
+            "work_images/digital-dev/joonggoje/joonggoje_lineage.png",
+            "work_images/digital-dev/joonggoje/joonggoje_event.png",
+            "work_images/digital-dev/joonggoje/joonggoje_closing.png",
+            "work_images/digital-dev/joonggoje/joonggoje_organization.png",
+            "work_images/digital-dev/joonggoje/joonggoje_archive.png",
+            "work_images/digital-dev/joonggoje/joonggoje_record_hero.png",
+            "work_images/digital-dev/joonggoje/joonggoje_record_dances.png",
+            "work_images/digital-dev/joonggoje/joonggoje_record_photos.png",
+            "work_images/digital-dev/joonggoje/joonggoje_record_documents.png"
+        ],
+        "tags": [
+            "Responsive Web Design",
+            "Desktop · iPad · Mobile",
+            "Digital Heritage Archive",
+            "Interactive Storytelling",
+            "Performance Information",
+            "Artist Profiles",
+            "Performance Archive",
+            "Korean Traditional Dance"
+        ],
+        "description": "중고제예무회의 전통춤과 예인, 전승의 맥락 및 공연 정보를 하나의 디지털 플랫폼으로 엮은 공식 웹사이트입니다. 데스크톱·아이패드·모바일 화면과 홍지영·염현주·이애리의 개별 프로필, 공연 아카이브까지 담았습니다.",
+        "featured": true,
+        "link": "http://joonggoje.kr/"
     },
     {
         "id": "touchdesigner-vision-tracking",
