@@ -9,7 +9,8 @@
 - 대표 주소: https://www.jihyunpark.art/
 - 사이트맵: https://www.jihyunpark.art/sitemap.xml
 - 검색로봇 안내: https://www.jihyunpark.art/robots.txt
-- 홈페이지의 WebSite 구조화 데이터와 페이지별 Open Graph·Twitter 공유 정보
+- 홈페이지의 WebSite 구조화 데이터와 Open Graph·Twitter 공유 정보
+- GitHub Pages의 HTTPS 강제 전환 활성화
 - 주요 페이지 5개의 대표 주소(canonical), 동일 포트폴리오의 기존 하위 경로도 해당 대표 주소로 연결
 
 기존 CNAME의 `www.jihyunpark.art` 설정을 따릅니다. `https://jihyunpark.art/`에서 www 주소로 이동하는 것은 기존 GitHub Pages 설정입니다. 사이트맵에는 대표 페이지 5개만 포함하며, 같은 내용의 기존 하위 경로는 중복해서 넣지 않았습니다. 기존 화면, 스타일, 기능 스크립트와 GA4 ID `G-GBLKSHTRN8`은 유지합니다.
